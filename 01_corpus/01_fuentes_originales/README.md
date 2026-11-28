@@ -1,3 +1,3 @@
 # 01_fuentes_originales
 
-Contiene las fuentes originales utilizadas para construir el corpus.
+Contiene los 48 .txt tomados de la página de prensa del gobierno nacional https://www.presidencia.gov.co/
