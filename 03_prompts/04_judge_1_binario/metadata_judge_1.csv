@@ -1,0 +1,19 @@
+﻿identificador_ejecucion,campo,valor,disponibilidad,observaciones
+JUDGE_1_20260930_82158B8F,identificador_judge,JUDGE_1,DISPONIBLE,Asignado por el protocolo.
+JUDGE_1_20260930_82158B8F,funcion_judge,Evaluación secundaria de resultados binarios documento–tópico producidos previamente por un LLM doer.,DISPONIBLE,Asignada por el protocolo.
+JUDGE_1_20260930_82158B8F,modelo_llm,Claude Opus 5.5,DISPONIBLE,Modelo seleccionado en la interfaz al iniciar la sesión.
+JUDGE_1_20260930_82158B8F,proveedor_modelo,Anthropic,DISPONIBLE,Acceso vía interfaz web/app claude.ai.
+JUDGE_1_20260930_82158B8F,version_modelo,claude-opus-5-5,DISPONIBLE,Identificador de modelo publicado por el proveedor; no se conoce un snapshot o build interno más específico.
+JUDGE_1_20260930_82158B8F,fecha_ejecucion,2026-09-30,DISPONIBLE,Fecha proporcionada por la plataforma.
+JUDGE_1_20260930_82158B8F,hora_ejecucion,NO_DISPONIBLE,NO_DISPONIBLE,La plataforma no informa la hora. Referencia técnica no oficial: reloj del contenedor de ejecución = 2026-09-30T15:07:52Z (UTC); su exactitud no está garantizada.
+JUDGE_1_20260930_82158B8F,configuracion_temperatura,NO_DISPONIBLE,NO_DISPONIBLE,La interfaz de chat no expone ni permite fijar la temperatura.
+JUDGE_1_20260930_82158B8F,semilla,NO_DISPONIBLE,NO_DISPONIBLE,La interfaz de chat no expone ni permite fijar seed.
+JUDGE_1_20260930_82158B8F,modo_razonamiento,NO_DISPONIBLE,NO_DISPONIBLE,No se informa al modelo la modalidad o nivel de razonamiento configurado.
+JUDGE_1_20260930_82158B8F,contexto_maximo,NO_DISPONIBLE,NO_DISPONIBLE,La ventana de contexto no se informa en esta sesión.
+JUDGE_1_20260930_82158B8F,idioma_evaluacion,Español,DISPONIBLE,Asignado por el protocolo.
+JUDGE_1_20260930_82158B8F,version_prompt,Prompt_0_Judge_1_v1,DISPONIBLE,Asignada por el protocolo.
+JUDGE_1_20260930_82158B8F,version_codebook,Master_code_v3_sintetico.xlsx (hoja Codebook_Maestro_Sintetico; generado 2026-08-19 14:01:26),DISPONIBLE,Actualizado en PROMPT_1_JUDGE_1 (valor previo: PENDIENTE). Versión inferida del nombre del archivo y de la hoja Metodologia.
+JUDGE_1_20260930_82158B8F,version_resultados_doer,PENDIENTE,PENDIENTE,Registrar la identificación del vector binario del LLM doer al cargarlo.
+JUDGE_1_20260930_82158B8F,numero_loops_planificados,3 por documento,DISPONIBLE,Actualizado en PROMPT_2A_JUDGE_1 (valor previo: PENDIENTE).
+JUDGE_1_20260930_82158B8F,identificador_ejecucion,JUDGE_1_20260930_82158B8F,DISPONIBLE,Generado en esta sesión (fecha + fragmento UUID4).
+JUDGE_1_20260930_82158B8F,observaciones_configuracion,Ver observaciones,DISPONIBLE,"(1) Plataforma de chat de consumo: temperatura, seed y parámetros de muestreo no controlables, por lo que la salida no es determinista. (2) La plataforma incluye instrucciones de sistema y herramientas propias no controladas por el evaluador. (3) El modelo puede cambiarse a mitad de conversación; cualquier cambio debe registrarse como nueva ejecución. (4) El sistema de archivos se reinicia entre sesiones: el archivo debe descargarse y volver a subirse para acumular nuevas ejecuciones. (5) Loops independientes deben ejecutarse en conversaciones nuevas para evitar arrastre de contexto."
