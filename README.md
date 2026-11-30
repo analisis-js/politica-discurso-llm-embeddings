@@ -19,57 +19,13 @@ El repositorio documenta el pipeline utilizado para:
 
 El repositorio público contiene únicamente las **versiones finales o consolidadas** de cada etapa. Las versiones históricas, archivos de seguimiento, controles parciales y resultados intermedios permanecen en el entorno privado de trabajo.
 
----
+<img width="2550" height="1778" alt="pipeline_estructurado" src="https://github.com/user-attachments/assets/ea0a87ce-d638-422f-8151-8e7e4443a123" />
 
-## Pipeline general
-
-```text
-Corpus
-  ↓
-Preparación y segmentación
-  ↓
-Codebook ChatGPT ─────┐
-                      ├──→ Comparación semántica
-Codebook Claude ──────┘
-                              ↓
-                       Codebook Maestro
-                              ↓
-             ┌────────────────┼─────────────────┐
-             ↓                ↓                 ↓
-        Binaria (B)      Ordinal (O)      Embeddings (E)
-             └────────────────┼─────────────────┘
-                              ↓
-                       Auditoría Judges
-                              ↓
-                    Comparación de métodos
-                              ↓
-                Selección del método ordinal
-                              ↓
-                  Reclasificación informada
-                              ↓
-                    Matriz ordinal O*
-                              ↓
-                    Análisis longitudinal
-```
-
----
+----
 
 ## Estructura del repositorio
 
-```text
-politica-discurso-llm-embeddings/
-├── 01_corpus/
-├── 02_codebooks_taxonomia/
-├── 03_prompts/
-├── 04_asignacion_topicos/
-├── 05_evaluacion_validacion/
-├── 06_analisis_temporal/
-├── 07_notebooks/
-├── 08_resultados/
-├── 09_material_suplementario/
-├── README.md
-└── CITATION.cff
-```
+<img width="2550" height="1350" alt="repo_estructura" src="https://github.com/user-attachments/assets/35efb6b6-34e4-4ce5-9adc-424d485e2349" />
 
 ### `01_corpus/`
 
