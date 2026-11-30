@@ -1,0 +1,4 @@
+﻿representacion,variable_original,informacion,acuerdo_judge_3_de_3_pct,evidencia_de_auditoria,limitacion,topicos_con_variacion,topicos_sin_variacion
+binaria,valor_doer (0/1),presencia / ausencia,100.0,Judge 1: ratificación de la clase binaria original,No mide grados; repetibilidad perfecta no demuestra exactitud,23,0
+ordinal,valor_original (0–5),niveles ordenados de intensidad,100.0,Judge 2: posibles sobreestimaciones de valores positivos,Criterios entre niveles pueden generar inflación; no tratar niveles como intervalos iguales,23,0
+coseno,valor_max_coseno,proximidad del segmento más similar al tópico,78.62,Judge 3: sustentación del segmento recuperado e inestabilidad,Máximo dependiente de recuperación; similitud no equivale a presencia ni intensidad,23,0

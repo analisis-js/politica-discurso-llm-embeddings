@@ -1,0 +1,4 @@
+﻿representacion,n_pares,n_valores_distintos_global,topicos_con_variacion,topicos_sin_variacion,mediana,p10,p90,desviacion_estandar
+binaria,1104,2,23,0,0.0,0.0,1.0,0.4403
+ordinal,1104,6,23,0,0.0,0.0,5.0,1.8975
+coseno,1104,1104,23,0,0.3351,0.2412,0.4667,0.0877

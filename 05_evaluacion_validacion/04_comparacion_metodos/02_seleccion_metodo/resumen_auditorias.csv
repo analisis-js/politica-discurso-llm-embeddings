@@ -1,0 +1,4 @@
+﻿representacion,judge,n_unidades_grupo_interes,pct_sustentada_grupo_interes,pct_no_sustentada_grupo_interes,pct_acuerdo_3_3,interpretacion_grupo
+binaria,judge_1,290,88.62,0.0,100.0,binaria=1
+ordinal,judge_2,529,72.59,0.0,100.0,ordinal>0
+coseno,judge_3,529,26.28,47.07,78.62,ordinal>0
