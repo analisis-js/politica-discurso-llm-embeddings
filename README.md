@@ -10,12 +10,12 @@ El repositorio documenta el pipeline utilizado para:
 
 1. preparar, normalizar y segmentar el corpus;
 2. construir codebooks independientes mediante dos modelos de lenguaje;
-3. comparar semánticamente dichos codebooks y consolidarlos en un Codebook Maestro;
-4. asignar tópicos mediante diferentes estrategias de representación;
-5. auditar las asignaciones mediante LLM-as-a-Judge;
-6. comparar las estrategias y seleccionar la representación más adecuada;
-7. refinar la valoración temática seleccionada;
-8. analizar longitudinalmente la evolución de los tópicos.
+3. comparar semánticamente dichos codebooks y consolidarlos en un Codebook Maestro y asignar tópicos mediante diferentes estrategias de representación;
+4. auditar las asignaciones mediante LLM as a Judge;
+5. comparar las estrategias y seleccionar la representación más adecuada;
+6. refinar la valoración temática seleccionada;
+7. analizar longitudinalmente la evolución de los tópicos.
+8. Auditoria final de la selección ordinal con el LLM as a judge
 
 El repositorio público contiene únicamente las **versiones finales o consolidadas** de cada etapa. Las versiones históricas, archivos de seguimiento, controles parciales y resultados intermedios permanecen en el entorno privado de trabajo.
 
@@ -25,7 +25,8 @@ El repositorio público contiene únicamente las **versiones finales o consolida
 
 ## Estructura del repositorio
 
-<img width="2550" height="1350" alt="repo_estructura" src="https://github.com/user-attachments/assets/35efb6b6-34e4-4ce5-9adc-424d485e2349" />
+<img width="2550" height="1740" alt="repo_estructura" src="https://github.com/user-attachments/assets/8e8c200f-f6a3-40e9-b6ec-e41f4bc00f93" />
+
 
 ### `01_corpus/`
 
