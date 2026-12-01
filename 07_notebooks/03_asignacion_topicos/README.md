@@ -1,3 +1,3 @@
 # 03_asignacion_topicos
 
-Esta por definir si se ingresa información.
+**scoseno_topic_seg_embedding.ipynb:** calcula los embeddings de segmentos, las similitudes coseno y los máximos documento–tópico que producen la matriz E.
