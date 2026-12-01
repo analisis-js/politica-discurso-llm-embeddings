@@ -1,3 +1,3 @@
 # 05_analisis_temporal
 
-Pendiente
+Análisis longitudinal.
