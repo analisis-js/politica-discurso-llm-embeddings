@@ -108,7 +108,7 @@ Incluye:
 - tablas de comportamiento temporal;
 - figuras longitudinales.
 
-### `07_*notebooks*/`
+### `07_notebooks/`
 
 Contiene los *notebooks* necesarios para reproducir las principales etapas computacionales del estudio.
 
@@ -159,13 +159,7 @@ Las asignaciones de los *judges* corresponden a las respuestas obtenidas durante
 
 ## Correspondencia con los apéndices
 
-| Apéndice | Contenido | Ubicación principal |
-|---|---|---|
-| **A** | Material metodológico para la construcción inductiva del codebook | `02_codebooks_taxonomia/` y `03_prompts/` |
-| **B** | 48 discursos, metadatos, segmentos discursivos y Codebook Maestro | `01_corpus/` y `02_codebooks_taxonomia/` |
-| **C** | Prompts de construcción, asignación, auditoría y reclasificación | `03_prompts/` y `05_evaluacion_validacion/` |
-| **D** | Resultados B, O, E y O\*; estructura integrada para embeddings; embeddings de segmentos y respuestas de los judges | `04_asignacion_topicos/` y `05_evaluacion_validacion/` |
-| **E** | Notebooks y registro de ejecución experimental | `07_notebooks/` y `08_material_suplementario/` |
+<img width="3000" height="1720" alt="tabla_apendices" src="https://github.com/user-attachments/assets/acebd968-7e63-4c08-9922-2e54162d039a" />
 
 ---
 
@@ -179,7 +173,7 @@ Para favorecer la claridad, trazabilidad y reproducibilidad del repositorio se a
 - no se duplican archivos entre carpetas;
 - cada archivo posee una ubicación metodológica principal;
 - se conservan los identificadores que forman parte del *pipeline*;
-- los *notebooks* se concentran en `*07_notebooks*/`;
+- los *notebooks* se concentran en `07_notebooks/`;
 - los parámetros experimentales no verificables se identifican explícitamente como tales.
 
 ---
